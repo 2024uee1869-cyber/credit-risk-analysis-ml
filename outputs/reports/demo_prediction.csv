@@ -1,0 +1,2 @@
+Row,Prediction,Bad_Risk_Probability,Model_Used
+25,Good Credit Risk,0.39876483459699164,Logistic Regression
